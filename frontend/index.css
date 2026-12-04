@@ -1,5 +1,6 @@
 body{
     background-color: rgb(214, 222, 175);
+    
 }
 .card{
     
@@ -25,5 +26,30 @@ body{
 }
 .card button:hover{
     background-color: darksalmon;
+    cursor: pointer;
+}
+.links{
+    padding: 20px;
+    border:0cap;
+
+}
+.navbar{    
+    background-color: rgb(176, 216, 203);
+    border: 2px;
+    border-style: solid;
+    margin-top:5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 30px;
+    padding: 15px;
+}
+.navbar a{
+    text-shadow: 0cap;
+    padding: 15px;
+    text-decoration: none;
+    color: rgb(115, 44, 236);
+}
+.navbar a:hover{
+    background-color: beige;
     cursor: pointer;
 }
